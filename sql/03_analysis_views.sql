@@ -63,3 +63,4 @@ FROM chess_analysis
 GROUP BY opponent_name
 HAVING COUNT(*) >= 10
 ORDER BY games_played DESC;
+

@@ -14,7 +14,8 @@ CREATE TABLE raw_games (
     result VARCHAR(10),
     result_raw VARCHAR(10),
     year INTEGER,
-    game_date DATE,
+    date DATE,
     format VARCHAR(20),
     moves TEXT
 );
+

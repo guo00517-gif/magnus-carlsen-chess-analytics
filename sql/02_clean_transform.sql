@@ -12,7 +12,7 @@ SELECT
     player_rating,
     result,
     year,
-    game_date,
+    date,
     format,
     (player_rating - opponent_rating) AS rating_advantage,
     CASE
